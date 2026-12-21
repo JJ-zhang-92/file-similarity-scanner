@@ -62,7 +62,7 @@ python file_similarity_scanner.py
 
 ```bash
 pip install pyinstaller
-pyinstaller --onefile --windowed --add-binary "es.exe;." --name "FileSimilarityScanner" file_similarity_scanner.py
+pyinstaller --onefile --windowed --add-binary "es.exe;." --add-data "LICENSE-es.txt;." --name "FileSimilarityScanner" file_similarity_scanner.py
 ```
 
 ## 算法
@@ -86,11 +86,13 @@ pyinstaller --onefile --windowed --add-binary "es.exe;." --name "FileSimilarityS
 
 - Python 3.13 + tkinter（GUI）
 - difflib（文本相似度）
-- es.exe（Everything 命令行接口，内置 MIT 许可）
+- es.exe（Everything 命令行接口，[MIT 许可](LICENSE-es.txt)）
 - ctypes（回收站删除 / 驱动器检测）
 - threading.Event（暂停/继续控制）
 - PyInstaller（打包单文件 EXE）
 
 ## License
 
-[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)
+本项目原创代码采用 [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)。
+
+随附的 [es.exe 1.1.0.30](https://github.com/voidtools/es/tree/1.1.0.30) 由 voidtools 提供，沿用 [MIT 许可证](LICENSE-es.txt)。分发含 es.exe 的版本时，请在发布包中一并附上 LICENSE-es.txt。
