@@ -93,4 +93,4 @@ pyinstaller --onefile --windowed --add-binary "es.exe;." --name "FileSimilarityS
 
 ## License
 
-MIT
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)
